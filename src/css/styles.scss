@@ -35,6 +35,7 @@ p{
 
 header {
     background-color: #012e40;
+    color: white;
 }
 
 header .container {
@@ -46,7 +47,6 @@ header .container {
 
 header nav ul {
     display: flex;
-    gap: 2rem;
 }
 
 header nav ul li {
