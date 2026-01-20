@@ -49,6 +49,20 @@ header nav ul li a:hover {
     background-color: #0c3444;
 }
 
+/* Footer */
+footer {
+    background-color: #012e40;
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+}
+
+footer .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 
 
 
