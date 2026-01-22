@@ -105,3 +105,18 @@ footer .container {
     gap: 1rem;
 }
 
+/* Media queries */
+
+/* Tablet */
+@media (max-width: 900px){
+    .grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px){
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
