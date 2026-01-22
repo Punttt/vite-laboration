@@ -127,11 +127,15 @@ footer .container {
 
     header nav ul{
         flex-direction: column;
-        align-items: center;
+        align-items: stretch;
+        width: 100%;
+    }
+
+    header nav ul li a{
+        text-align: center;
     }
 
     header nav {
-        background-color: #0c3444;
         width: 100%;
         margin-top: 1rem;
     }
