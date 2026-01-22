@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
+/* General settings */
 *{
     margin: 0;
     padding: 0;
@@ -31,7 +32,10 @@ h3 {
 p{
     margin-bottom: 1rem;
 }
-
+img {
+    width: 100%;
+    height: auto;
+}
 
 
 /* Header */
@@ -64,20 +68,16 @@ header nav ul li a {
 header nav ul li a:hover {
     background-color: #0c3444;
 }
+header nav ul li a.active {
+    background-color: #0c3444;
+}
 
 /* main */
-
-main .container {
-    max-width: 800px;
-}
 
 /* Footer */
 footer {
     background-color: #012e40;
     color: white;
-    position: absolute;
-    width: 100%;
-    bottom: 0;
 }
 
 footer .container {
@@ -87,10 +87,57 @@ footer .container {
 }
 
 
-
+/* Utility */
 
 .container {
     max-width: 1100px;
     margin: 0 auto;
     padding: 2rem 1rem;
+}
+.container-sm {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+/* Media queries */
+
+/* Tablet */
+@media (max-width: 900px){
+    .grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px){
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    header .container{
+        flex-direction: column;
+        padding: 1rem 0 0;
+    }
+
+    header nav ul{
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+    }
+
+    header nav ul li a{
+        text-align: center;
+    }
+
+    header nav {
+        width: 100%;
+        margin-top: 1rem;
+    }
 }
