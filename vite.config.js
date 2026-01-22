@@ -1,5 +1,6 @@
 import { defineConfig } from "vite";
 import { resolve } from "path";
+import { ViteImageOptimizer } from 'vite-plugin-image-optimizer';
 
 export default defineConfig({
     build: {
@@ -10,5 +11,24 @@ export default defineConfig({
                 publish: resolve(__dirname, "publish.html")
             }
         }
-    }
+    },
+    plugins: [
+        ViteImageOptimizer({
+            png: {
+                quality: 75
+            },
+            jpg: {
+                quality: 75
+            },
+            jpeg: {
+                quality: 75
+            },
+            webp: {
+                quality: 70
+            },
+            avif: {
+                quality: 65
+            }
+        })
+    ]
 })
