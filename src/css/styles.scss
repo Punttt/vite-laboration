@@ -119,4 +119,20 @@ footer .container {
     .grid {
         grid-template-columns: 1fr;
     }
+
+    header .container{
+        flex-direction: column;
+        padding: 1rem 0 0;
+    }
+
+    header nav ul{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    header nav {
+        background-color: #0c3444;
+        width: 100%;
+        margin-top: 1rem;
+    }
 }
