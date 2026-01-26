@@ -23,16 +23,35 @@
     <main>
       <div class="container-sm">
         <h2>Arbetsprocess</h2>
-        <p>Jag började projektet med att öppna kommandotolken och skapa ett nytt Vite-projekt med kommandot npm create vite@latest. Under installationen valde jag projektnamnet vite-laboration, valde vanilla som mall och JavaScript som språk. Därefter öppnade jag projektet i Visual Studio Code med code ..</p>
-        <p>När projektet var öppnat skapade jag ett Git-repository via VS Codes gränssnitt. Jag lade upp en main-branch och skapade direkt en separat utvecklingsbranch som fick namnet development. När repot låg på GitHub kopplade jag det till Netlify för automatisk publicering. Jag valde main som deploy-branch och ställde in build-kommandot till npm run build samt publiceringsmappen till dist.</p>
-        <p>För att hantera flera undersidor lade jag till en vite.config.js och konfigurerade Rollup-inställningar för att bygga både index.html, pictures.html och publish.html. Jag skapade dessa sidor i projektet och lade in dem i navigationsmenyn med länkarna /pictures och /publish. Efter detta testade jag projektet lokalt och körde även npm run build för att säkerställa att filerna genererades korrekt i dist-mappen.</p>
-        <p>Därefter arbetade jag med bildmaterialet. Jag hämtade fem royalty-fria fotografier från Unsplash och redigerade dem i Photopea. Alla bilder beskars till 3:2-format och sparades som WebP med en bredd på 400px för att passa min grid-layout och hålla filstorleken nere.</p>
-        <p>För att automatisera bildoptimeringen installerade jag vite-plugin-image-optimizer samt sharp. I vite.config.js lade jag till pluginet och justerade komprimeringsnivåerna för olika format. Jag satte kvaliteten till 75 för PNG, JPG och JPEG, 70 för AVIF och testade mig fram till att WebP fungerade bäst på kvalitet 80. Detta gav en bra balans mellan filstorlek och bildkvalitet.</p>
+        <p>
+          Jag började projektet med att öppna kommandotolken och skapa ett nytt Vite-projekt med kommandot npm create vite@latest. 
+          Under installationen valde jag projektnamnet vite-laboration, valde vanilla som mall och JavaScript som språk. Därefter öppnade 
+          jag projektet i Visual Studio Code med code ..
+        </p>
+        <p>
+          När projektet var öppnat skapade jag ett Git-repository via VS Codes gränssnitt. Jag lade upp en main-branch och skapade direkt en 
+          separat utvecklingsbranch som fick namnet development. När repot låg på GitHub kopplade jag det till Netlify för automatisk publicering. 
+          Jag valde main som deploy-branch och ställde in build-kommandot till npm run build samt publiceringsmappen till dist.
+        </p>
+        <p>
+          För att hantera flera undersidor lade jag till en vite.config.js och konfigurerade Rollup-inställningar för att bygga både index.html, 
+          pictures.html och publish.html. Jag skapade dessa sidor i projektet och lade in dem i navigationsmenyn med länkarna /pictures och /publish. 
+          Efter detta testade jag projektet lokalt och körde även npm run build för att säkerställa att filerna genererades korrekt i dist-mappen.
+        </p>
+        <p>
+          Därefter arbetade jag med bildmaterialet. Jag hämtade fem royalty-fria fotografier från Unsplash och redigerade dem i Photopea. Alla bilder 
+          beskars till 3:2-format och sparades som WebP med en bredd på 400px för att passa min grid-layout och hålla filstorleken nere.
+        </p>
+        <p>
+          För att automatisera bildoptimeringen installerade jag vite-plugin-image-optimizer samt sharp. I vite.config.js lade jag till pluginet och 
+          justerade komprimeringsnivåerna för olika format. Jag satte kvaliteten till 75 för PNG, JPG och JPEG, 70 för AVIF och testade mig fram till 
+          att WebP fungerade bäst på kvalitet 80. Detta gav en bra balans mellan filstorlek och bildkvalitet.
+        </p>
       </div>
     </main>
     <footer>
       <div class="container">
-        <p>Pontus Johansson, 2025.</p>
+        <p>Pontus Johansson, 2025. DT211G</p>
       </div>
     </footer>
     <script type="module" src="/src/js/main.js"></script>
